@@ -1,0 +1,27 @@
+
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.nrt.camera'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.nrt.camera'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+}
+
+dependencies {
+    def camerax = "1.4.2"
+
+    implementation 'androidx.activity:activity:1.10.1'
+    implementation "androidx.camera:camera-core:$camerax"
+    implementation "androidx.camera:camera-camera2:$camerax"
+    implementation "androidx.camera:camera-lifecycle:$camerax"
+    implementation "androidx.camera:camera-view:$camerax"
+}
